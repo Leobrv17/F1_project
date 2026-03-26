@@ -1,17 +1,20 @@
 [project]
 name = "kernelgp"
 version = "0.1.0"
-description = ""
+description = "F1 management micro-kernel with dynamically loaded plugins"
 authors = [
     {name = "Leo Breviere",email = "leo.breviere@gmail.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.11"
 dependencies = [
 ]
 
 [tool.poetry]
 packages = [{include = "kernelgp", from = "src"}]
+
+[tool.poetry.scripts]
+kernelgp = "kernelgp.main:main"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
